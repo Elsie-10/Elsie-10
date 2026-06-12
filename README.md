@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on [School-Management System](https://github.com/Elsie-10/School-management-system)
 
-- 🌱 I’m currently learning **MongoDB, C, C++**
+- 🌱 I’m currently learning **MongoDB, docker, AI and ML**
 
 - 👨‍💻 All of my projects are available at [https://resume-theta-mauve.vercel.app/](https://resume-theta-mauve.vercel.app/)
 
@@ -11,7 +11,7 @@
 
 - 📫 How to reach me **elsieoscar06@gmail.com**
 
-- 📄 Know about my experiences [I have prior experience from doing a bootcamp Software Engineering Course in Moringa School.](I have prior experience from doing a bootcamp Software Engineering Course in Moringa School.)
+- 📄 Know about my experiences [I have prior experience from doing a bootcamp Software Engineering Course in Moringa School.]
 
 - ⚡ Fun fact **I think that I learn faster than most people expect I could.**
 
