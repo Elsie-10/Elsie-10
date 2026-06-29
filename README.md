@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Elsie Oscar</h1>
 <h3 align="center">I am a solution oriented Full-Stack Developer</h3>
 
-- 🔭 I’m currently working on [School-Management System](https://github.com/Elsie-10/School-management-system)
+- 🔭 I’m currently working on Tea-Terrific Website
 
 - 🌱 I’m currently learning **MongoDB, docker, AI and ML**
 
