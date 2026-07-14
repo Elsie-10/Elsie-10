@@ -3,11 +3,11 @@ Hi 👋 I'm Elsie Oscar
 </h1>
 
 <h3 align="center">
-💻 Software Engineer • 🤖 AI Enthusiast • 🚀 Building technology that solves real-world problems
+💻 Software Engineer | 🤖 AI Enthusiast | 🚀 Building technology that solves real-world problems
 </h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&center=true&vCenter=true&width=650&lines=Software+Engineer;AI+Enthusiast;Full+Stack+Developer;Always+Learning...;Turning+Ideas+Into+Products+✨" />
+Building software where Artificial Intelligence meets real-world impact.
 </p>
 
 ---
@@ -16,40 +16,29 @@ Hi 👋 I'm Elsie Oscar
 
 Hey there! 👋
 
-I'm **Elsie**, a Software Engineer from **Kenya 🇰🇪** who enjoys building applications that make people's lives easier.
+I'm **Elsie**, a software engineer from **Kenya 🇰🇪** passionate about building applications that improve people's lives.
 
-Currently I'm sharpening my software engineering skills at **Samsung Innovation Campus**, after completing my Software Engineering program at **Moringa School**.
+I completed my **Software Engineering** training at **Moringa School** and I'm currently advancing my skills at **Samsung Innovation Campus**.
 
-I love combining **software engineering + AI** to create useful, scalable and human-centered products.
-
-Currently you'll usually find me...
-
-☕ Debugging code
-
-🤖 Experimenting with AI
-
-📚 Learning something new
-
-🚀 Building projects
+I'm especially interested in the intersection of **Software Engineering**, **Artificial Intelligence**, and **human-centered technology**. My goal is to build scalable applications that solve meaningful problems.
 
 ---
 
-## 🚀 What I'm Working On
+## 🚀 Currently Working On
 
-🌸 A maternal health platform helping mothers navigate the postpartum journey
+🌸 A maternal health platform supporting mothers through the postpartum journey.
 
-💻 Full Stack Web Applications
+💻 Full-stack web applications.
 
-🤖 AI-powered developer workflows
+🤖 AI-powered software solutions.
 
-🌍 Open Source Projects
+📚 Continuously improving my software engineering skills through hands-on projects.
 
 ---
 
 ## 🛠 Tech Stack
 
 ### Languages
-
 - JavaScript
 - Python
 - SQL
@@ -57,23 +46,19 @@ Currently you'll usually find me...
 - CSS
 
 ### Frontend
-
 - React
 - Next.js
 
 ### Backend
-
 - Node.js
 - Express.js
 - REST APIs
 
-### Database
-
+### Databases
 - MongoDB
 - SQL
 
 ### Tools
-
 - Git
 - GitHub
 - VS Code
@@ -88,68 +73,37 @@ Currently you'll usually find me...
 - Machine Learning
 - Software Architecture
 - System Design
-- Cloud Technologies
 - Docker
+- Cloud Technologies
 - Prompt Engineering
 
 ---
 
-## 🎯 Career Goals
+## 🎯 Interested In
 
-I'm actively looking for opportunities in:
-
-✔ Software Engineering
-
-✔ Full Stack Development
-
-✔ Backend Development
-
-✔ AI Engineering
-
-✔ Graduate Software Engineer Roles
-
-✔ Open Source Collaboration
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
-
-</p>
+- Software Engineering
+- Full-Stack Development
+- Backend Development
+- AI Engineering
+- Open Source
+- Building impactful products
 
 ---
 
 ## 💡 Fun Facts
 
-🐛 I don't panic when I see errors anymore... I negotiate with them.
+🐛 Bugs fear me... eventually.
 
-🤖 I enjoy using AI to write better software—not to avoid learning.
+🤖 I enjoy using AI to become a better developer, not to replace learning.
 
-🌱 Every project teaches me something new.
+☕ Coffee has assisted in fixing at least 73% of my bugs.
 
-☕ Coffee and debugging are close friends.
-
-😂 Yes... my GitHub profile picture is a cartoon. The code, however, is very real.
+😂 My profile picture is a cartoon. My commits are real.
 
 ---
 
-## 🤝 Let's Connect
+## 📈 GitHub Philosophy
 
-💼 LinkedIn
+> *"Every commit is one step closer to becoming the engineer I aspire to be."*
 
-📧 Email
-
-🌍 Portfolio (Coming Soon...)
-
-⭐ If you like my projects, consider giving them a star!
+⭐ Thanks for stopping by!
