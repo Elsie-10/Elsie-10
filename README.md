@@ -1,30 +1,155 @@
-<h1 align="center">Hi 👋, I'm Elsie Oscar</h1>
-<h3 align="center">I am a solution oriented Full-Stack Developer</h3>
+<h1 align="center">
+Hi 👋 I'm Elsie Oscar
+</h1>
 
-- 🔭 I’m currently working on Tea-Terrific Website
+<h3 align="center">
+💻 Software Engineer • 🤖 AI Enthusiast • 🚀 Building technology that solves real-world problems
+</h3>
 
-- 🌱 I’m currently learning **MongoDB, docker, AI and ML**
-
-- 👨‍💻 All of my projects are available at [https://resume-theta-mauve.vercel.app/](https://resume-theta-mauve.vercel.app/)
-
-- 💬 Ask me about **Nextjs,Python and Flask**
-
-- 📫 How to reach me **elsieoscar06@gmail.com**
-
-- 📄 Know about my experiences [I have prior experience from doing a bootcamp Software Engineering Course in Moringa School.]
-
-- ⚡ Fun fact **I think that I learn faster than most people expect I could.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/elsie oscar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="elsie oscar" height="30" width="40" /></a>
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&center=true&vCenter=true&width=650&lines=Software+Engineer;AI+Enthusiast;Full+Stack+Developer;Always+Learning...;Turning+Ideas+Into+Products+✨" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+---
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/Elsie-10"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="Elsie-10" /></a></p><br><br>
+## 👩‍💻 About Me
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=elsie-10&show_icons=true&locale=en&layout=compact" alt="elsie-10" /></p>
+Hey there! 👋
 
+I'm **Elsie**, a Software Engineer from **Kenya 🇰🇪** who enjoys building applications that make people's lives easier.
+
+Currently I'm sharpening my software engineering skills at **Samsung Innovation Campus**, after completing my Software Engineering program at **Moringa School**.
+
+I love combining **software engineering + AI** to create useful, scalable and human-centered products.
+
+Currently you'll usually find me...
+
+☕ Debugging code
+
+🤖 Experimenting with AI
+
+📚 Learning something new
+
+🚀 Building projects
+
+---
+
+## 🚀 What I'm Working On
+
+🌸 A maternal health platform helping mothers navigate the postpartum journey
+
+💻 Full Stack Web Applications
+
+🤖 AI-powered developer workflows
+
+🌍 Open Source Projects
+
+---
+
+## 🛠 Tech Stack
+
+### Languages
+
+- JavaScript
+- Python
+- SQL
+- HTML
+- CSS
+
+### Frontend
+
+- React
+- Next.js
+
+### Backend
+
+- Node.js
+- Express.js
+- REST APIs
+
+### Database
+
+- MongoDB
+- SQL
+
+### Tools
+
+- Git
+- GitHub
+- VS Code
+- Postman
+- Figma
+
+---
+
+## 🌱 Currently Learning
+
+- Artificial Intelligence
+- Machine Learning
+- Software Architecture
+- System Design
+- Cloud Technologies
+- Docker
+- Prompt Engineering
+
+---
+
+## 🎯 Career Goals
+
+I'm actively looking for opportunities in:
+
+✔ Software Engineering
+
+✔ Full Stack Development
+
+✔ Backend Development
+
+✔ AI Engineering
+
+✔ Graduate Software Engineer Roles
+
+✔ Open Source Collaboration
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
+
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+
+</p>
+
+---
+
+## 💡 Fun Facts
+
+🐛 I don't panic when I see errors anymore... I negotiate with them.
+
+🤖 I enjoy using AI to write better software—not to avoid learning.
+
+🌱 Every project teaches me something new.
+
+☕ Coffee and debugging are close friends.
+
+😂 Yes... my GitHub profile picture is a cartoon. The code, however, is very real.
+
+---
+
+## 🤝 Let's Connect
+
+💼 LinkedIn
+
+📧 Email
+
+🌍 Portfolio (Coming Soon...)
+
+⭐ If you like my projects, consider giving them a star!
